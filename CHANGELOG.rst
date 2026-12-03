@@ -2,8 +2,8 @@
 Changelog for package gz_sensors_vendor
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.0.8 (2026-12-03)
+------------------
 * Bump version to 8.4.0 (`#26 <https://github.com/gazebo-release/gz_sensors_vendor/issues/26>`_)
 * Contributors: Addisu Z. Taddese
 
